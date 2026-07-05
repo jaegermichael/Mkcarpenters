@@ -61,7 +61,7 @@ export default function Header() {
             className="flex items-center space-x-3 group focus:outline-none"
             id="logo"
           >
-            <div className="w-12 h-12 rounded-2xl overflow-hidden bg-neutral-900 border border-neutral-800 shadow-md shadow-amber-900/20 group-hover:shadow-amber-500/25 transition-shadow">
+            <div className="w-12 h-12 rounded-2xl overflow-hidden bg-red-950/90 border border-red-600/70 shadow-md shadow-red-950/30 group-hover:shadow-red-500/30 transition-shadow">
               <img
                 src="/src/assets/images/logo.png"
                 alt="MK Carpenters logo"
@@ -71,9 +71,9 @@ export default function Header() {
             </div>
             <div className="hidden sm:block">
               <span className="font-display text-xl font-bold tracking-tight text-white block">
-                MK <span className="text-amber-500">CARPENTERS</span>
+                MK <span className="text-red-500">CARPENTERS</span>
               </span>
-              <span className="text-[10px] uppercase tracking-[0.2em] font-mono text-amber-500/70 block leading-none">
+              <span className="text-[10px] uppercase tracking-[0.2em] font-mono text-red-400 block leading-none">
                 Zimbabwe
               </span>
             </div>
@@ -86,10 +86,10 @@ export default function Header() {
                 key={link.name}
                 href={link.href}
                 onClick={(e) => handleLinkClick(e, link.href)}
-                className="font-sans text-sm font-medium text-neutral-300 hover:text-amber-500 transition-colors relative py-1 group"
+                className="font-sans text-sm font-medium text-neutral-300 hover:text-red-500 transition-colors relative py-1 group"
               >
                 {link.name}
-                <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-amber-500 transition-all duration-300 group-hover:w-full"></span>
+                <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-red-500 transition-all duration-300 group-hover:w-full"></span>
               </a>
             ))}
           </nav>
@@ -98,16 +98,16 @@ export default function Header() {
           <div className="hidden lg:flex items-center space-x-4">
             <a
               href="tel:+263772100200"
-              className="flex items-center space-x-2 text-neutral-300 hover:text-amber-500 font-sans text-sm font-semibold transition-colors"
+              className="flex items-center space-x-2 text-neutral-300 hover:text-red-400 font-sans text-sm font-semibold transition-colors"
               id="header-phone"
             >
-              <Phone className="w-4 h-4 text-amber-500" />
+              <Phone className="w-4 h-4 text-red-500" />
               <span>+263 77 245 4545</span>
             </a>
             <a
               href="#contact"
               onClick={(e) => handleLinkClick(e, '#contact')}
-              className="px-5 py-2.5 bg-amber-500 hover:bg-amber-600 text-neutral-950 font-sans text-sm font-bold rounded-lg transition-all shadow-md shadow-amber-500/10 hover:shadow-amber-500/20 flex items-center space-x-1.5 hover:translate-x-0.5 transform duration-200"
+              className="px-5 py-2.5 bg-red-600 hover:bg-red-700 text-white font-sans text-sm font-bold rounded-lg transition-all shadow-md shadow-red-500/20 hover:shadow-red-500/30 flex items-center space-x-1.5 hover:translate-x-0.5 transform duration-200"
               id="header-cta"
             >
               <span>Request Quote</span>
@@ -119,7 +119,7 @@ export default function Header() {
           <div className="flex lg:hidden items-center space-x-3">
             <a
               href="tel:+263772454545"
-              className="w-10 h-10 rounded-lg border border-neutral-800 flex items-center justify-center text-amber-500 hover:bg-neutral-900 transition-colors"
+              className="w-10 h-10 rounded-lg border border-neutral-800 flex items-center justify-center text-red-500 hover:bg-neutral-900 transition-colors"
               aria-label="Call MK Carpenters"
               id="mobile-phone-shortcut"
             >
@@ -151,7 +151,7 @@ export default function Header() {
                 key={link.name}
                 href={link.href}
                 onClick={(e) => handleLinkClick(e, link.href)}
-                className="px-4 py-3 font-sans text-base font-semibold text-neutral-200 hover:text-amber-500 hover:bg-neutral-900/50 rounded-lg transition-all"
+                className="px-4 py-3 font-sans text-base font-semibold text-neutral-200 hover:text-red-500 hover:bg-neutral-900/50 rounded-lg transition-all"
               >
                 {link.name}
               </a>
@@ -159,10 +159,10 @@ export default function Header() {
           </nav>
           <div className="pt-4 border-t border-neutral-800/80 space-y-4 px-4">
             <div className="flex items-center space-x-3 text-neutral-300">
-              <Phone className="w-5 h-5 text-amber-500" />
+              <Phone className="w-5 h-5 text-red-500" />
               <div>
                 <span className="block text-xs text-neutral-500 font-mono">CALL US DIRECTLY</span>
-                <a href="tel:+263772454545" className="text-base font-bold hover:text-amber-500">
+                <a href="tel:+263772454545" className="text-base font-bold hover:text-red-500">
                   +263 77 245 4545
                 </a>
               </div>
@@ -170,7 +170,7 @@ export default function Header() {
             <a
               href="#contact"
               onClick={(e) => handleLinkClick(e, '#contact')}
-              className="w-full py-3 bg-amber-500 hover:bg-amber-600 text-neutral-950 text-center font-sans font-bold rounded-lg transition-colors flex items-center justify-center space-x-2"
+              className="w-full py-3 bg-red-600 hover:bg-red-700 text-white text-center font-sans font-bold rounded-lg transition-colors flex items-center justify-center space-x-2"
             >
               <span>Get a Free Quote</span>
               <ArrowRight className="w-4 h-4" />

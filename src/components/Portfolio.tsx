@@ -65,11 +65,11 @@ export default function Portfolio() {
         
         {/* Header */}
         <div className="text-center max-w-3xl mx-auto mb-16">
-          <span className="text-xs font-mono uppercase tracking-[0.25em] text-amber-500 block mb-3">
+          <span className="text-xs font-mono uppercase tracking-[0.25em] text-red-500 block mb-3">
             OUR GALLERY
           </span>
           <h2 className="font-display text-3xl sm:text-4xl lg:text-5xl font-bold text-white tracking-tight leading-none">
-            Masterpieces of <span className="text-amber-500">Fine Woodwork</span>
+            Masterpieces of <span className="text-red-500">Fine Woodwork</span>
           </h2>
           <p className="font-sans text-base text-neutral-400 mt-4 leading-relaxed font-light">
             Browse through some of our premium projects completed across Zimbabwe. Toggle the "Before/After" switches on designated cards to see the incredible transformation.
@@ -87,7 +87,7 @@ export default function Portfolio() {
               }}
               className={`px-5 py-2.5 rounded-lg text-sm font-semibold transition-all duration-200 cursor-pointer ${
                 selectedCategory === cat
-                  ? 'bg-amber-500 text-neutral-950 shadow-md shadow-amber-500/10'
+                  ? 'bg-red-600 text-white shadow-md shadow-red-500/10'
                   : 'bg-neutral-800/60 text-neutral-400 hover:text-white hover:bg-neutral-800'
               }`}
             >
@@ -159,7 +159,7 @@ export default function Portfolio() {
                     <div className="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300 z-10">
                       <button
                         onClick={() => setLightboxIndex(index)}
-                        className="w-12 h-12 rounded-full bg-amber-500/90 hover:bg-amber-500 text-neutral-950 flex items-center justify-center shadow-lg transform scale-90 group-hover:scale-100 transition-transform cursor-pointer"
+                        className="w-12 h-12 rounded-full bg-red-600/90 hover:bg-red-600 text-white flex items-center justify-center shadow-lg transform scale-90 group-hover:scale-100 transition-transform cursor-pointer"
                         title="Enlarge Image"
                       >
                         <Eye className="w-5 h-5" />
@@ -167,7 +167,7 @@ export default function Portfolio() {
                     </div>
 
                     {/* Corner category tag */}
-                    <span className="absolute bottom-4 right-4 bg-neutral-950/85 backdrop-blur-md text-amber-500 border border-neutral-800 text-[10px] font-mono px-2.5 py-1 rounded-md font-semibold tracking-wider">
+                    <span className="absolute bottom-4 right-4 bg-neutral-950/85 backdrop-blur-md text-red-500 border border-neutral-800 text-[10px] font-mono px-2.5 py-1 rounded-md font-semibold tracking-wider">
                       {project.category}
                     </span>
                   </div>
@@ -175,11 +175,11 @@ export default function Portfolio() {
                   {/* Project Details */}
                   <div className="p-6">
                     <div className="flex items-center space-x-1.5 text-neutral-400 text-xs font-mono mb-2">
-                      <MapPin className="w-3.5 h-3.5 text-amber-500 flex-shrink-0" />
+                      <MapPin className="w-3.5 h-3.5 text-red-500 flex-shrink-0" />
                       <span className="tracking-tight">{project.location}</span>
                     </div>
                     
-                    <h3 className="font-display text-lg font-bold text-white group-hover:text-amber-400 transition-colors">
+                    <h3 className="font-display text-lg font-bold text-white group-hover:text-red-400 transition-colors">
                       {project.title}
                     </h3>
                     
@@ -188,8 +188,8 @@ export default function Portfolio() {
                     </p>
 
                     {hasBeforeOption && (
-                      <div className="flex items-center space-x-1.5 mt-4 p-2 bg-amber-500/5 rounded-lg border border-amber-500/10 text-[10px] font-mono text-amber-400">
-                        <Sparkles className="w-3.5 h-3.5 flex-shrink-0 animate-pulse text-amber-500" />
+                      <div className="flex items-center space-x-1.5 mt-4 p-2 bg-red-500/5 rounded-lg border border-red-500/10 text-[10px] font-mono text-red-400">
+                        <Sparkles className="w-3.5 h-3.5 flex-shrink-0 animate-pulse text-red-500" />
                         <span>Featured Renovation: Toggle "Before/After" above!</span>
                       </div>
                     )}
@@ -260,14 +260,14 @@ export default function Portfolio() {
                 <div className="w-full md:w-80 p-8 flex flex-col justify-between bg-neutral-900 border-t md:border-t-0 md:border-l border-neutral-800">
                   <div className="space-y-6">
                     <div>
-                      <span className="text-[10px] font-mono uppercase tracking-widest text-amber-500">
+                      <span className="text-[10px] font-mono uppercase tracking-widest text-red-500">
                         {filteredProjects[lightboxIndex].category}
                       </span>
                       <h3 className="font-display text-xl font-bold text-white mt-1 leading-tight">
                         {filteredProjects[lightboxIndex].title}
                       </h3>
                       <div className="flex items-center space-x-1.5 text-neutral-400 text-xs font-mono mt-2">
-                        <MapPin className="w-3.5 h-3.5 text-amber-500 flex-shrink-0" />
+                        <MapPin className="w-3.5 h-3.5 text-red-500 flex-shrink-0" />
                         <span>{filteredProjects[lightboxIndex].location}</span>
                       </div>
                     </div>

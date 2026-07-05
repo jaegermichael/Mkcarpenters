@@ -68,9 +68,9 @@ export default function Footer() {
               </div>
               <div>
                 <span className="font-display text-lg font-bold tracking-tight text-white block">
-                  MK <span className="text-amber-500">CARPENTERS</span>
+                  MK <span className="text-red-500">CARPENTERS</span>
                 </span>
-                <span className="text-[9px] uppercase tracking-[0.2em] font-mono text-amber-500/70 block leading-none">
+                <span className="text-[9px] uppercase tracking-[0.2em] font-mono text-red-500/70 block leading-none">
                   Zimbabwe
                 </span>
               </div>
@@ -86,7 +86,7 @@ export default function Footer() {
                 href="https://facebook.com"
                 target="_blank"
                 rel="noreferrer"
-                className="w-8 h-8 rounded-lg bg-neutral-900 border border-neutral-800 flex items-center justify-center hover:text-amber-500 hover:border-amber-500/50 transition-colors"
+                className="w-8 h-8 rounded-lg bg-neutral-900 border border-neutral-800 flex items-center justify-center hover:text-red-500 hover:border-red-500/50 transition-colors"
                 aria-label="Facebook Profile"
               >
                 <Facebook className="w-4 h-4" />
@@ -95,7 +95,7 @@ export default function Footer() {
                 href="https://instagram.com"
                 target="_blank"
                 rel="noreferrer"
-                className="w-8 h-8 rounded-lg bg-neutral-900 border border-neutral-800 flex items-center justify-center hover:text-amber-500 hover:border-amber-500/50 transition-colors"
+                className="w-8 h-8 rounded-lg bg-neutral-900 border border-neutral-800 flex items-center justify-center hover:text-red-500 hover:border-red-500/50 transition-colors"
                 aria-label="Instagram Profile"
               >
                 <Instagram className="w-4 h-4" />
@@ -114,7 +114,7 @@ export default function Footer() {
                   <a
                     href={link.href}
                     onClick={(e) => handleLinkClick(e, link.href)}
-                    className="hover:text-amber-500 transition-colors text-xs font-medium"
+                    className="hover:text-red-500 transition-colors text-xs font-medium"
                   >
                     {link.name}
                   </a>
@@ -150,17 +150,17 @@ export default function Footer() {
             </h4>
             <ul className="space-y-3.5 text-xs text-neutral-500">
               <li className="flex items-start space-x-2.5">
-                <MapPin className="w-4 h-4 text-amber-500 flex-shrink-0 mt-0.5" />
+                <MapPin className="w-4 h-4 text-red-500 flex-shrink-0 mt-0.5" />
                 <span>Stand 1928, Graniteside Industrial Area, Harare, Zimbabwe</span>
               </li>
               <li className="flex items-center space-x-2.5">
-                <Phone className="w-4 h-4 text-amber-500 flex-shrink-0" />
+                <Phone className="w-4 h-4 text-red-500 flex-shrink-0" />
                 <a href="tel:+263772454545" className="hover:text-white transition-colors">
                   +263 77 245 4545
                 </a>
               </li>
               <li className="flex items-center space-x-2.5">
-                <Mail className="w-4 h-4 text-amber-500 flex-shrink-0" />
+                <Mail className="w-4 h-4 text-red-500 flex-shrink-0" />
                 <a href="mailto:info@mkcarpenters.co.zw" className="hover:text-white transition-colors">
                   info@mkcarpenters.co.zw
                 </a>
@@ -179,7 +179,7 @@ export default function Footer() {
 
           <button
             onClick={handleScrollToTop}
-            className="px-4 py-2 rounded-lg bg-neutral-900 border border-neutral-800 hover:border-amber-500 text-neutral-500 hover:text-amber-500 transition-all text-xs font-mono uppercase tracking-wider flex items-center space-x-1.5 focus:outline-none cursor-pointer"
+            className="px-4 py-2 rounded-lg bg-neutral-900 border border-neutral-800 hover:border-red-500 text-neutral-500 hover:text-red-500 transition-all text-xs font-mono uppercase tracking-wider flex items-center space-x-1.5 focus:outline-none cursor-pointer"
             title="Back to Top"
           >
             <span>Back to Top</span>

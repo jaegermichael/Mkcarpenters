@@ -45,14 +45,14 @@ export default function FloatingWhatsApp() {
         href={whatsappUrl}
         target="_blank"
         rel="noreferrer"
-        className="w-14 h-14 rounded-full bg-emerald-500 hover:bg-emerald-600 text-white flex items-center justify-center shadow-2xl transition-all duration-300 hover:scale-110 active:scale-95 relative pointer-events-auto group focus:outline-none"
+        className="w-14 h-14 rounded-full bg-red-600 hover:bg-red-700 text-white flex items-center justify-center shadow-2xl transition-all duration-300 hover:scale-110 active:scale-95 relative pointer-events-auto group focus:outline-none"
         aria-label="Chat on WhatsApp"
         id="whatsapp-trigger"
       >
         {/* Pulsing ring */}
-        <span className="absolute inset-0 rounded-full bg-emerald-500/30 animate-ping pointer-events-none scale-105 group-hover:animate-none"></span>
+        <span className="absolute inset-0 rounded-full bg-red-500/30 animate-ping pointer-events-none scale-105 group-hover:animate-none"></span>
 
-        <MessageCircle className="w-7 h-7 fill-white stroke-[1.8] text-emerald-500" />
+        <MessageCircle className="w-7 h-7 fill-white stroke-[1.8] text-red-600" />
       </a>
 
     </div>

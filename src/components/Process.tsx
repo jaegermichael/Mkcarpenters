@@ -49,11 +49,11 @@ const TextCard = ({ step, isEven, isMobile = false }: CardProps) => (
       )}
 
       <div className="flex items-center justify-between mb-4">
-        <span className="text-xs uppercase tracking-wider font-mono text-amber-500 font-bold">
+        <span className="text-xs uppercase tracking-wider font-mono text-red-500 font-bold">
           STEP 0{step.number}
         </span>
         {step.timeframe && (
-          <span className="px-2.5 py-0.5 rounded-full bg-amber-500/10 border border-amber-500/20 text-[10px] font-mono text-amber-400 font-semibold">
+          <span className="px-2.5 py-0.5 rounded-full bg-red-500/10 border border-red-500/20 text-[10px] font-mono text-red-400 font-semibold">
             {step.timeframe}
           </span>
         )}
@@ -95,17 +95,17 @@ const ImageCard = ({ step, isEven }: { step: typeof PROCESS_STEPS[0]; isEven: bo
 export default function Process() {
   return (
     <section id="process" className="py-24 bg-neutral-900 border-t border-b border-neutral-800/40 relative">
-      <div className="absolute top-0 left-1/2 -translate-x-1/2 w-64 h-64 bg-amber-600/5 rounded-full blur-3xl pointer-events-none"></div>
+      <div className="absolute top-0 left-1/2 -translate-x-1/2 w-64 h-64 bg-red-600/5 rounded-full blur-3xl pointer-events-none"></div>
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         
         {/* Header */}
         <div className="text-center max-w-3xl mx-auto mb-20">
-          <span className="text-xs font-mono uppercase tracking-[0.25em] text-amber-500 block mb-3">
+          <span className="text-xs font-mono uppercase tracking-[0.25em] text-red-500 block mb-3">
             HOW WE WORK
           </span>
           <h2 className="font-display text-3xl sm:text-4xl lg:text-5xl font-bold text-white tracking-tight leading-none">
-            Our Seamless <span className="text-amber-500">6-Step Process</span>
+            Our Seamless <span className="text-red-500">6-Step Process</span>
           </h2>
           <p className="font-sans text-base text-neutral-400 mt-4 leading-relaxed font-light">
             We follow a reliable, structured approach from the first conceptual drawing to the final inspection, guaranteeing flawless custom results with clear communication.
@@ -116,7 +116,7 @@ export default function Process() {
         <div className="relative" id="timeline-container">
           
           {/* Vertical Center Track (hidden on mobile) */}
-          <div className="absolute left-4 md:left-1/2 top-10 bottom-10 w-[2px] bg-gradient-to-b from-amber-500/20 via-amber-500/50 to-amber-500/20 -translate-x-1/2 hidden md:block"></div>
+          <div className="absolute left-4 md:left-1/2 top-10 bottom-10 w-[2px] bg-gradient-to-b from-red-500/20 via-red-500/50 to-red-500/20 -translate-x-1/2 hidden md:block"></div>
 
           <div className="space-y-12 md:space-y-20">
             {PROCESS_STEPS.map((step, idx) => {
@@ -132,7 +132,7 @@ export default function Process() {
                   
                   {/* Timeline Node Icon (positioned precisely on center track) */}
                   <div className="absolute left-4 md:left-1/2 top-4 md:top-1/2 md:-translate-y-1/2 -translate-x-1/2 z-20">
-                    <div className="w-10 h-10 md:w-12 md:h-12 rounded-full bg-neutral-950 border-2 border-amber-500 flex items-center justify-center text-amber-500 shadow-xl shadow-amber-950/20">
+                    <div className="w-10 h-10 md:w-12 md:h-12 rounded-full bg-neutral-950 border-2 border-red-500 flex items-center justify-center text-red-500 shadow-xl shadow-red-950/20">
                       <IconComponent className="w-5 h-5 md:w-6 md:h-6" />
                     </div>
                   </div>

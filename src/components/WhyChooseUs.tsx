@@ -23,11 +23,11 @@ export default function WhyChooseUs() {
         
         {/* Header */}
         <div className="text-center max-w-3xl mx-auto mb-16">
-          <span className="text-xs font-mono uppercase tracking-[0.25em] text-amber-500 block mb-3">
+          <span className="text-xs font-mono uppercase tracking-[0.25em] text-red-500 block mb-3">
             THE MK STANDARD
           </span>
           <h2 className="font-display text-3xl sm:text-4xl lg:text-5xl font-bold text-white tracking-tight leading-none">
-            Why Choose <span className="text-amber-500">MK Carpenters</span>?
+            Why Choose <span className="text-red-500">MK Carpenters</span>?
           </h2>
           <p className="font-sans text-base text-neutral-400 mt-4 leading-relaxed font-light">
             We hold ourselves to the absolute highest benchmark of joinery and woodworking quality. Here is the commitment we bring to every home and business client across Zimbabwe.
@@ -67,7 +67,7 @@ export default function WhyChooseUs() {
                 <div>
                   {/* Decorative corner tag or accent index */}
                   <div className="flex items-center justify-between mb-6">
-                    <div className="w-12 h-12 rounded-xl bg-amber-500/5 group-hover:bg-amber-500/10 border border-amber-500/10 group-hover:border-amber-500/20 flex items-center justify-center text-amber-500 transition-colors">
+                    <div className="w-12 h-12 rounded-xl bg-red-500/5 group-hover:bg-red-500/10 border border-red-500/10 group-hover:border-red-500/20 flex items-center justify-center text-red-500 transition-colors">
                       <IconComponent className="w-5 h-5 stroke-[1.8]" />
                     </div>
                     <span className="text-xs font-mono text-neutral-700 font-bold group-hover:text-amber-500/30 transition-colors">

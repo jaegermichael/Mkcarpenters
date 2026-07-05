@@ -130,8 +130,8 @@ export default function Hero() {
       </div>
 
       {/* Decorative Wood Ring Accents */}
-      <div className="absolute -top-12 -right-12 w-96 h-96 rounded-full border border-amber-500/5 pointer-events-none z-10 hidden lg:block"></div>
-      <div className="absolute -bottom-24 -left-24 w-128 h-128 rounded-full border border-amber-500/5 pointer-events-none z-10 hidden lg:block"></div>
+      <div className="absolute -top-12 -right-12 w-96 h-96 rounded-full border border-red-500/5 pointer-events-none z-10 hidden lg:block"></div>
+      <div className="absolute -bottom-24 -left-24 w-128 h-128 rounded-full border border-red-500/5 pointer-events-none z-10 hidden lg:block"></div>
 
       {/* Primary Layout Container */}
       <div className="relative z-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-10 pb-28 md:pb-32 text-left w-full flex flex-col md:flex-row md:items-center justify-between min-h-[calc(100vh-5rem)]">
@@ -148,14 +148,14 @@ export default function Hero() {
               className="space-y-4 md:space-y-6"
             >
               {/* Category Subtitle */}
-              <span className="text-xs sm:text-sm uppercase tracking-[0.25em] font-mono text-amber-500 font-bold block">
+              <span className="text-xs sm:text-sm uppercase tracking-[0.25em] font-mono text-red-500 font-bold block">
                 {activeSlide.category}
               </span>
 
               {/* Headline - Mixed Style: Solid + Stroke */}
               <h1 className="font-display text-4xl sm:text-6xl lg:text-7xl font-extrabold tracking-tight leading-[0.95] text-white">
                 <span className="block mb-1">{activeSlide.titleLine1}</span>
-                <span className="block text-transparent [-webkit-text-stroke:1px_#966441] sm:[-webkit-text-stroke:1.5px_#966441] hover:[-webkit-text-stroke:1.5px_#f59e0b] transition-all duration-300">
+                <span className="block text-transparent [-webkit-text-stroke:1px_#dc2626] sm:[-webkit-text-stroke:1.5px_#dc2626] hover:[-webkit-text-stroke:1.5px_#ef4444] transition-all duration-300">
                   {activeSlide.titleLine2}
                 </span>
               </h1>
@@ -166,7 +166,7 @@ export default function Hero() {
                   <React.Fragment key={idx}>
                     {text}
                     {idx < arr.length - 1 && (
-                      <span className="text-[#c08253] font-medium border-b border-[#966441]/30">
+                      <span className="text-red-400 font-medium border-b border-red-500/30">
                         {activeSlide.highlightWord}
                       </span>
                     )}
@@ -178,9 +178,9 @@ export default function Hero() {
 
           {/* Action buttons mirroring the earthy cedar/brown layout */}
           <div className="mt-8 md:mt-10 flex flex-wrap gap-4" id="hero-actions">
-            <button
-              onClick={() => scrollToSection('#contact')}
-              className="px-8 py-3.5 bg-[#966441] hover:bg-[#b07851] text-white font-sans text-sm sm:text-base font-bold rounded-xl transition-all shadow-lg shadow-neutral-950/40 hover:shadow-amber-950/20 flex items-center justify-center space-x-2.5 group transform hover:-translate-y-0.5 cursor-pointer border border-[#b07851]/20"
+              <button
+                onClick={() => scrollToSection('#contact')}
+                className="px-8 py-3.5 bg-red-600 hover:bg-red-700 text-white font-sans text-sm sm:text-base font-bold rounded-xl transition-all shadow-lg shadow-neutral-950/40 hover:shadow-red-900/20 flex items-center justify-center space-x-2.5 group transform hover:-translate-y-0.5 cursor-pointer border border-red-500/20"
             >
               <span>Start Now</span>
               <ArrowRight className="w-4 h-4 sm:w-5 sm:h-5 group-hover:translate-x-1 transition-transform" />
@@ -197,16 +197,16 @@ export default function Hero() {
         {/* Right / Bottom-Right: Sliders & Horizontal Preview Deck */}
         <div className="mt-12 md:mt-0 flex flex-col items-start md:items-end justify-end md:max-w-md lg:max-w-xl w-full">
           {/* Thumbnails row */}
-          <div className="flex items-center gap-3 sm:gap-4 overflow-x-auto pb-4 w-full scrollbar-none justify-start md:justify-end">
+          <div className="flex items-center gap-3 sm:gap-4 overflow-x-auto pb-4 w-full pl-10 sm:pl-16 lg:pl-20 pr-3 sm:pr-4 scrollbar-none justify-start md:justify-end">
             {SLIDES.map((slide, index) => {
               const isActive = index === activeIndex;
               return (
                 <button
                   key={slide.id}
                   onClick={() => handleSelectSlide(index)}
-                  className={`relative flex-shrink-0 w-28 h-18 sm:w-36 sm:h-22 rounded-xl overflow-hidden border transition-all duration-300 cursor-pointer text-left group
+                  className={`relative flex-shrink-0 min-w-[7rem] w-28 h-18 sm:w-36 sm:h-22 rounded-xl overflow-hidden border transition-all duration-300 cursor-pointer text-left group
                     ${isActive 
-                      ? 'border-amber-500 scale-105 shadow-xl ring-2 ring-amber-500/20' 
+                      ? 'border-red-500 scale-105 shadow-xl ring-2 ring-red-500/20' 
                       : 'border-neutral-800 hover:border-neutral-600 opacity-60 hover:opacity-100'
                     }`}
                 >
@@ -227,7 +227,7 @@ export default function Hero() {
                   </div>
                   
                   {isActive && (
-                    <div className="absolute top-2 right-2 w-2 h-2 rounded-full bg-amber-500 animate-pulse"></div>
+                    <div className="absolute top-2 right-2 w-2 h-2 rounded-full bg-red-500 animate-pulse"></div>
                   )}
                 </button>
               );
@@ -244,8 +244,8 @@ export default function Hero() {
         <div className="flex flex-col items-center space-y-2">
           <span className="text-[10px] font-mono text-neutral-500">01</span>
           <div className="relative w-[1.5px] h-24 bg-neutral-800/80 rounded-full overflow-hidden">
-            <motion.div 
-              className="absolute top-0 left-0 right-0 bg-amber-500 rounded-full"
+          <motion.div 
+            className="absolute top-0 left-0 right-0 bg-red-500 rounded-full"
               initial={{ height: '25%' }}
               animate={{ 
                 height: `${((activeIndex + 1) / SLIDES.length) * 100}%` 
@@ -277,7 +277,7 @@ export default function Hero() {
             href="https://wa.me/263773123456"
             target="_blank"
             rel="noopener noreferrer"
-            className="text-neutral-500 hover:text-amber-500 transition-colors"
+            className="text-neutral-500 hover:text-red-500 transition-colors"
             title="WhatsApp Support"
           >
             <MessageCircle className="w-4 h-4" />
@@ -310,7 +310,7 @@ export default function Hero() {
       <div className="absolute bottom-6 left-1/2 transform -translate-x-1/2 z-20 flex flex-col items-center">
         <button
           onClick={() => scrollToSection('#about')}
-          className="group flex flex-col items-center text-neutral-500 hover:text-amber-500 transition-all cursor-pointer"
+          className="group flex flex-col items-center text-neutral-500 hover:text-red-500 transition-all cursor-pointer"
           aria-label="Scroll down"
         >
           <span className="text-[8px] sm:text-[9px] uppercase tracking-[0.3em] font-mono mb-1 group-hover:tracking-[0.35em] transition-all duration-300">
@@ -318,7 +318,7 @@ export default function Hero() {
           </span>
           <div className="w-5 h-8 rounded-full border border-neutral-800 group-hover:border-amber-500/50 flex justify-center p-1 transition-colors">
             <motion.div 
-              className="w-1 h-1.5 rounded-full bg-neutral-500 group-hover:bg-amber-500"
+              className="w-1 h-1.5 rounded-full bg-neutral-500 group-hover:bg-red-500"
               animate={{ y: [0, 10, 0] }}
               transition={{ repeat: Infinity, duration: 1.5, ease: 'easeInOut' }}
             />

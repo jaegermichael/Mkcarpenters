@@ -38,7 +38,6 @@ export default function Contact() {
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
-    // Simulate API call or quote submission
     setFormSubmitted(true);
   };
 
@@ -62,21 +61,21 @@ export default function Contact() {
     <section id="contact" className="bg-neutral-900 text-white relative">
       
       {/* ==================== CTA SECTION BANNER ==================== */}
-      <div className="py-20 bg-gradient-to-br from-amber-950 via-neutral-950 to-neutral-950 border-t border-b border-neutral-800 relative overflow-hidden">
-        <div className="absolute right-0 bottom-0 w-80 h-80 bg-amber-500/5 rounded-full blur-3xl pointer-events-none"></div>
+      <div className="py-20 bg-gradient-to-br from-red-950 via-neutral-950 to-neutral-950 border-t border-b border-neutral-800 relative overflow-hidden">
+        <div className="absolute right-0 bottom-0 w-80 h-80 bg-red-500/5 rounded-full blur-3xl pointer-events-none"></div>
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10 space-y-6">
           <motion.div
             initial={{ opacity: 0, scale: 0.95 }}
             whileInView={{ opacity: 1, scale: 1 }}
             viewport={{ once: true }}
-            className="inline-flex items-center space-x-2 px-3 py-1 bg-amber-500/10 border border-amber-500/20 rounded-full text-xs font-mono text-amber-400"
+            className="inline-flex items-center space-x-2 px-3 py-1 bg-red-500/10 border border-red-500/20 rounded-full text-xs font-mono text-red-400"
           >
             <Sparkles className="w-3.5 h-3.5" />
             <span>ZIMBABWE'S PREFERRED CARPENTERS</span>
           </motion.div>
           
           <h2 className="font-display text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight">
-            Ready to Bring Your <span className="text-amber-500">Vision to Life?</span>
+            Ready to Bring Your <span className="text-red-500">Vision to Life?</span>
           </h2>
           
           <p className="font-sans text-neutral-300 text-base sm:text-lg font-light leading-relaxed max-w-2xl mx-auto">
@@ -91,7 +90,7 @@ export default function Contact() {
                   element.scrollIntoView({ behavior: 'smooth', block: 'center' });
                 }
               }}
-              className="px-8 py-3.5 bg-amber-500 hover:bg-amber-600 text-neutral-950 font-sans font-bold text-sm uppercase tracking-wider rounded-xl transition-all shadow-md shadow-amber-500/15 flex items-center justify-center space-x-2 mx-auto cursor-pointer"
+              className="px-8 py-3.5 bg-red-600 hover:bg-red-700 text-white font-sans font-bold text-sm uppercase tracking-wider rounded-xl transition-all shadow-md shadow-red-500/15 flex items-center justify-center space-x-2 mx-auto cursor-pointer"
             >
               <span>Get a Free Quote</span>
               <ArrowRight className="w-4 h-4" />
@@ -107,7 +106,7 @@ export default function Contact() {
           {/* Left Column: Contact details & Map */}
           <div className="lg:col-span-5 space-y-10">
             <div>
-              <span className="text-xs font-mono uppercase tracking-[0.25em] text-amber-500 block mb-3">
+              <span className="text-xs font-mono uppercase tracking-[0.25em] text-red-500 block mb-3">
                 FIND US
               </span>
               <h3 className="font-display text-2xl sm:text-3xl font-bold tracking-tight text-white mb-4">
@@ -131,12 +130,12 @@ export default function Contact() {
             <div className="space-y-4">
               {/* Phone */}
               <div className="flex items-center space-x-4 p-5 rounded-xl bg-neutral-950/50 border border-neutral-800">
-                <div className="w-11 h-11 rounded-lg bg-amber-500/10 flex items-center justify-center text-amber-500">
+                <div className="w-11 h-11 rounded-lg bg-red-500/10 flex items-center justify-center text-red-500">
                   <Phone className="w-5 h-5" />
                 </div>
                 <div>
                   <span className="block text-[10px] font-mono text-neutral-500">CALL OR WHATSAPP</span>
-                  <a href="tel:+263772454545" className="block text-sm font-bold text-white hover:text-amber-500 transition-colors">
+                  <a href="tel:+263772454545" className="block text-sm font-bold text-white hover:text-red-500 transition-colors">
                     +263 77 245 4545
                   </a>
                 </div>
@@ -144,12 +143,12 @@ export default function Contact() {
 
               {/* Email */}
               <div className="flex items-center space-x-4 p-5 rounded-xl bg-neutral-950/50 border border-neutral-800">
-                <div className="w-11 h-11 rounded-lg bg-amber-500/10 flex items-center justify-center text-amber-500">
+                <div className="w-11 h-11 rounded-lg bg-red-500/10 flex items-center justify-center text-red-500">
                   <Mail className="w-5 h-5" />
                 </div>
                 <div>
                   <span className="block text-[10px] font-mono text-neutral-500">EMAIL ENQUIRIES</span>
-                  <a href="mailto:info@mkcarpenters.co.zw" className="block text-sm font-bold text-white hover:text-amber-500 transition-colors">
+                  <a href="mailto:info@mkcarpenters.co.zw" className="block text-sm font-bold text-white hover:text-red-500 transition-colors">
                     info@mkcarpenters.co.zw
                   </a>
                 </div>
@@ -157,7 +156,7 @@ export default function Contact() {
 
               {/* Location */}
               <div className="flex items-center space-x-4 p-5 rounded-xl bg-neutral-950/50 border border-neutral-800">
-                <div className="w-11 h-11 rounded-lg bg-amber-500/10 flex items-center justify-center text-amber-500">
+                <div className="w-11 h-11 rounded-lg bg-red-500/10 flex items-center justify-center text-red-500">
                   <MapPin className="w-5 h-5" />
                 </div>
                 <div>
@@ -190,7 +189,7 @@ export default function Contact() {
           {/* Right Column: Quote Estimator Form Container */}
           <div className="lg:col-span-7" id="quote-form-container">
             <div className="bg-neutral-950 border border-neutral-800 p-8 rounded-2xl shadow-xl relative">
-              <div className="absolute top-0 right-0 w-32 h-32 bg-amber-500/5 rounded-full blur-2xl pointer-events-none"></div>
+              <div className="absolute top-0 right-0 w-32 h-32 bg-red-500/5 rounded-full blur-2xl pointer-events-none"></div>
 
               <AnimatePresence mode="wait">
                 {!formSubmitted ? (
@@ -202,7 +201,7 @@ export default function Contact() {
                     className="space-y-6"
                   >
                     <div>
-                      <span className="text-[10px] font-mono uppercase tracking-widest text-amber-500 font-bold">
+                      <span className="text-[10px] font-mono uppercase tracking-widest text-red-500 font-bold">
                         QUOTATION ESTIMATOR
                       </span>
                       <h3 className="font-display text-xl sm:text-2xl font-bold text-white mt-1">
@@ -228,7 +227,7 @@ export default function Contact() {
                             value={formData.name}
                             onChange={handleInputChange}
                             placeholder="e.g. John Doe"
-                            className="w-full px-4 py-3 rounded-lg bg-neutral-900 border border-neutral-800 text-sm focus:outline-none focus:border-amber-500 text-white placeholder-neutral-500 transition-colors"
+                            className="w-full px-4 py-3 rounded-lg bg-neutral-900 border border-neutral-800 text-sm focus:outline-none focus:border-red-500 text-white placeholder-neutral-500 transition-colors"
                           />
                         </div>
 
@@ -244,7 +243,7 @@ export default function Contact() {
                             value={formData.email}
                             onChange={handleInputChange}
                             placeholder="e.g. john@gmail.com"
-                            className="w-full px-4 py-3 rounded-lg bg-neutral-900 border border-neutral-800 text-sm focus:outline-none focus:border-amber-500 text-white placeholder-neutral-500 transition-colors"
+                            className="w-full px-4 py-3 rounded-lg bg-neutral-900 border border-neutral-800 text-sm focus:outline-none focus:border-red-500 text-white placeholder-neutral-500 transition-colors"
                           />
                         </div>
                       </div>
@@ -263,7 +262,7 @@ export default function Contact() {
                             value={formData.phone}
                             onChange={handleInputChange}
                             placeholder="e.g. +263 77 123 4567"
-                            className="w-full px-4 py-3 rounded-lg bg-neutral-900 border border-neutral-800 text-sm focus:outline-none focus:border-amber-500 text-white placeholder-neutral-500 transition-colors"
+                            className="w-full px-4 py-3 rounded-lg bg-neutral-900 border border-neutral-800 text-sm focus:outline-none focus:border-red-500 text-white placeholder-neutral-500 transition-colors"
                           />
                         </div>
 
@@ -274,7 +273,7 @@ export default function Contact() {
                               name="whatsappEnabled"
                               checked={formData.whatsappEnabled}
                               onChange={handleInputChange}
-                              className="w-4.5 h-4.5 rounded border-neutral-800 bg-neutral-900 text-amber-500 focus:ring-0 cursor-pointer accent-amber-500"
+                              className="w-4.5 h-4.5 rounded border-neutral-800 bg-neutral-900 text-red-500 focus:ring-0 cursor-pointer accent-red-500"
                             />
                             <span>This number is available on WhatsApp</span>
                           </label>
@@ -292,7 +291,7 @@ export default function Contact() {
                             name="service"
                             value={formData.service}
                             onChange={handleInputChange}
-                            className="w-full px-4 py-3 rounded-lg bg-neutral-900 border border-neutral-800 text-sm focus:outline-none focus:border-amber-500 text-white transition-colors cursor-pointer"
+                            className="w-full px-4 py-3 rounded-lg bg-neutral-900 border border-neutral-800 text-sm focus:outline-none focus:border-red-500 text-white transition-colors cursor-pointer"
                           >
                             {SERVICES_DATA.map(s => (
                               <option key={s.id} value={s.title}>{s.title}</option>
@@ -312,7 +311,7 @@ export default function Contact() {
                             value={formData.location}
                             onChange={handleInputChange}
                             placeholder="e.g. Borrowdale, Harare"
-                            className="w-full px-4 py-3 rounded-lg bg-neutral-900 border border-neutral-800 text-sm focus:outline-none focus:border-amber-500 text-white placeholder-neutral-500 transition-colors"
+                            className="w-full px-4 py-3 rounded-lg bg-neutral-900 border border-neutral-800 text-sm focus:outline-none focus:border-red-500 text-white placeholder-neutral-500 transition-colors"
                           />
                         </div>
                       </div>
@@ -329,7 +328,7 @@ export default function Contact() {
                           value={formData.dimensions}
                           onChange={handleInputChange}
                           placeholder="e.g. 3m length x 2.4m height, or 10-seater size"
-                          className="w-full px-4 py-3 rounded-lg bg-neutral-900 border border-neutral-800 text-sm focus:outline-none focus:border-amber-500 text-white placeholder-neutral-500 transition-colors"
+                          className="w-full px-4 py-3 rounded-lg bg-neutral-900 border border-neutral-800 text-sm focus:outline-none focus:border-red-500 text-white placeholder-neutral-500 transition-colors"
                         />
                       </div>
 
@@ -345,13 +344,13 @@ export default function Contact() {
                           value={formData.description}
                           onChange={handleInputChange}
                           placeholder="Describe your design vision, timber preferences (Teak, Mukwa, Pine) or custom details..."
-                          className="w-full px-4 py-3 rounded-lg bg-neutral-900 border border-neutral-800 text-sm focus:outline-none focus:border-amber-500 text-white placeholder-neutral-500 transition-colors resize-none"
+                          className="w-full px-4 py-3 rounded-lg bg-neutral-900 border border-neutral-800 text-sm focus:outline-none focus:border-red-500 text-white placeholder-neutral-500 transition-colors resize-none"
                         ></textarea>
                       </div>
 
                       <button
                         type="submit"
-                        className="w-full py-4 bg-amber-500 hover:bg-amber-600 text-neutral-950 font-sans font-bold text-sm uppercase tracking-wider rounded-xl transition-all shadow-md shadow-amber-500/10 flex items-center justify-center space-x-2 cursor-pointer"
+                        className="w-full py-4 bg-red-600 hover:bg-red-700 text-white font-sans font-bold text-sm uppercase tracking-wider rounded-xl transition-all shadow-md shadow-red-500/10 flex items-center justify-center space-x-2 cursor-pointer"
                       >
                         <span>Submit Quote Request</span>
                         <Send className="w-4 h-4" />
@@ -373,23 +372,23 @@ export default function Contact() {
                     <div className="space-y-2">
                       <h3 className="font-display text-2xl font-bold text-white">Quote Request Submitted!</h3>
                       <p className="font-sans text-sm text-neutral-300 max-w-md mx-auto leading-relaxed">
-                        Thank you, <strong className="text-amber-500">{formData.name}</strong>. We have received your detailed specifications for <strong className="text-amber-500">{formData.service}</strong>.
+                        Thank you, <strong className="text-red-500">{formData.name}</strong>. We have received your detailed specifications for <strong className="text-red-500">{formData.service}</strong>.
                       </p>
                     </div>
 
                     <div className="bg-neutral-900 border border-neutral-800 p-5 rounded-xl max-w-md mx-auto text-left space-y-3">
                       <div className="flex items-center space-x-2 text-xs font-mono text-neutral-400">
-                        <Clock className="w-4 h-4 text-amber-500" />
+                        <Clock className="w-4 h-4 text-red-500" />
                         <span>ESTIMATED FOLLOW-UP TIME</span>
                       </div>
                       <p className="text-xs text-neutral-300 font-sans leading-relaxed">
-                        One of our master craftsmen will compute an approximate cost estimate and reach out to you via your phone number (<strong className="text-neutral-200">{formData.phone}</strong>) {formData.whatsappEnabled && 'on WhatsApp'} or email within <strong className="text-amber-500">24 hours</strong>. We will arrange a convenient time for a site measurements visit.
+                        One of our master craftsmen will compute an approximate cost estimate and reach out to you via your phone number (<strong className="text-neutral-200">{formData.phone}</strong>) {formData.whatsappEnabled && 'on WhatsApp'} or email within <strong className="text-red-500">24 hours</strong>. We will arrange a convenient time for a site measurements visit.
                       </p>
                     </div>
 
                     <button
                       onClick={handleReset}
-                      className="px-6 py-2.5 bg-neutral-900 hover:bg-neutral-800 text-amber-500 border border-amber-500/20 text-xs font-mono uppercase tracking-wider rounded-lg transition-colors cursor-pointer"
+                      className="px-6 py-2.5 bg-neutral-900 hover:bg-neutral-800 text-red-500 border border-red-500/20 text-xs font-mono uppercase tracking-wider rounded-lg transition-colors cursor-pointer"
                     >
                       Submit Another Request
                     </button>

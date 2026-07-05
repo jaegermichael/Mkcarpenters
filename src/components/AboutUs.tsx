@@ -28,7 +28,7 @@ export default function AboutUs() {
   return (
     <section id="about" className="py-24 bg-neutral-900 border-t border-neutral-800/40 relative overflow-hidden">
       {/* Visual background details */}
-      <div className="absolute top-0 right-1/4 w-96 h-96 bg-amber-500/5 rounded-full blur-3xl pointer-events-none"></div>
+      <div className="absolute top-0 right-1/4 w-96 h-96 bg-red-500/5 rounded-full blur-3xl pointer-events-none"></div>
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-16 items-center">
@@ -66,7 +66,7 @@ export default function AboutUs() {
               </div>
               
               {/* Floating absolute badge */}
-              <div className="absolute -bottom-6 -right-6 md:right-4 bg-amber-500 text-neutral-950 p-6 rounded-2xl shadow-xl max-w-xs border border-amber-600/20">
+              <div className="absolute -bottom-6 -right-6 md:right-4 bg-red-600 text-white p-6 rounded-2xl shadow-xl max-w-xs border border-red-500/20">
                 <span className="block font-display text-4xl font-extrabold leading-none">15+</span>
                 <span className="block font-sans text-sm font-bold tracking-tight mt-1">
                   Years of Unmatched Timber Craftsmanship in Zimbabwe
@@ -77,11 +77,11 @@ export default function AboutUs() {
             {/* Quick trust metrics */}
             <div className="grid grid-cols-2 gap-4 pt-4">
               <div className="bg-neutral-950/50 border border-neutral-800/80 p-4 rounded-xl">
-                <span className="text-amber-500 font-bold block text-lg">100% Genuine</span>
+                <span className="text-red-500 font-bold block text-lg">100% Genuine</span>
                 <p className="text-xs text-neutral-400 mt-1">Zimbabwean Teak, Mukwa & Pine hardwoods.</p>
               </div>
               <div className="bg-neutral-950/50 border border-neutral-800/80 p-4 rounded-xl">
-                <span className="text-amber-500 font-bold block text-lg">Guaranteed</span>
+                <span className="text-red-500 font-bold block text-lg">Guaranteed</span>
                 <p className="text-xs text-neutral-400 mt-1">Comprehensive quality warranty on fittings.</p>
               </div>
             </div>
@@ -90,12 +90,12 @@ export default function AboutUs() {
           {/* Right Column: Company Description & Highlights */}
           <div className="lg:col-span-7 space-y-8">
             <div>
-              <span className="text-xs font-mono uppercase tracking-[0.25em] text-amber-500 block mb-3">
+              <span className="text-xs font-mono uppercase tracking-[0.25em] text-red-500 block mb-3">
                 WHO WE ARE
               </span>
               <h2 className="font-display text-3xl sm:text-4xl font-bold text-white tracking-tight leading-none mb-6">
                 Committed to the Fine Art of <br />
-                <span className="text-amber-500">Premium Woodworking</span>
+                <span className="text-red-500">Premium Woodworking</span>
               </h2>
               <div className="space-y-4 font-sans text-base text-neutral-300 font-light leading-relaxed">
                 <p>
@@ -113,7 +113,7 @@ export default function AboutUs() {
                 const IconComponent = item.icon;
                 return (
                   <div key={index} className="flex space-x-3.5">
-                    <div className="flex-shrink-0 w-10 h-10 rounded-lg bg-amber-500/10 border border-amber-500/20 flex items-center justify-center text-amber-500 mt-1">
+                    <div className="flex-shrink-0 w-10 h-10 rounded-lg bg-red-500/10 border border-red-500/20 flex items-center justify-center text-red-500 mt-1">
                       <IconComponent className="w-5 h-5" />
                     </div>
                     <div>
