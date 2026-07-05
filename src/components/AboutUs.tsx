@@ -39,7 +39,7 @@ export default function AboutUs() {
               {/* Main Decorative Image */}
               <div className="aspect-[4/3] rounded-2xl overflow-hidden shadow-2xl border border-neutral-800">
                 <img
-                  src="/src/assets/images/Hero3.jpg"
+                  src="/images/Hero3.jpg"
                   alt="Fine Wood Joinery Close-up"
                   className="w-full h-full object-cover"
                   referrerPolicy="no-referrer"
@@ -49,7 +49,7 @@ export default function AboutUs() {
               <div className="mt-4 grid grid-cols-2 gap-4">
                 <div className="rounded-2xl overflow-hidden border border-neutral-800 shadow-lg">
                   <img
-                    src="/src/assets/images/669620225_122277609620017601_7575890349107756892_n.jpg"
+                    src="/images/669620225_122277609620017601_7575890349107756892_n.jpg"
                     alt="Bespoke furniture project"
                     className="w-full h-full object-cover"
                     referrerPolicy="no-referrer"
@@ -57,7 +57,7 @@ export default function AboutUs() {
                 </div>
                 <div className="rounded-2xl overflow-hidden border border-neutral-800 shadow-lg">
                   <img
-                    src="/src/assets/images/671151715_122277620282017601_5377273333945561276_n.jpg"
+                    src="/images/671151715_122277620282017601_5377273333945561276_n.jpg"
                     alt="Custom wardrobe installation"
                     className="w-full h-full object-cover"
                     referrerPolicy="no-referrer"

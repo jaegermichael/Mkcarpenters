@@ -63,7 +63,7 @@ export default function Header() {
           >
             <div className="w-12 h-12 rounded-2xl overflow-hidden bg-red-950/90 border border-red-600/70 shadow-md shadow-red-950/30 group-hover:shadow-red-500/30 transition-shadow">
               <img
-                src="/src/assets/images/logo.png"
+                src="/images/logo.png"
                 alt="MK Carpenters logo"
                 className="w-full h-full object-contain"
                 referrerPolicy="no-referrer"

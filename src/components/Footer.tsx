@@ -60,7 +60,7 @@ export default function Footer() {
             >
               <div className="w-12 h-12 rounded-2xl overflow-hidden bg-neutral-900 border border-neutral-800 shadow-md">
                 <img
-                  src="/src/assets/images/logo.png"
+                  src="/images/logo.png"
                   alt="MK Carpenters logo"
                   className="w-full h-full object-contain"
                   referrerPolicy="no-referrer"

@@ -37,7 +37,7 @@ export default function WhyChooseUs() {
         {/* Section image highlight */}
         <div className="mb-16 rounded-[2rem] overflow-hidden border border-neutral-800 shadow-2xl max-w-5xl mx-auto">
           <img
-            src="/src/assets/images/Hero.jpg"
+            src="/images/Hero.jpg"
             alt="MK Carpentry project showcase"
             className="w-full h-72 object-cover"
             referrerPolicy="no-referrer"

@@ -119,7 +119,7 @@ export default function Contact() {
 
             <div className="rounded-3xl overflow-hidden border border-neutral-800 shadow-2xl mb-8">
               <img
-                src="/src/assets/images/Hero3.jpg"
+                src="/images/Hero3.jpg"
                 alt="MK Carpenters site work"
                 className="w-full h-56 object-cover"
                 referrerPolicy="no-referrer"

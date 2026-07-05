@@ -10,7 +10,7 @@ const SLIDES = [
     titleLine2: 'FURNITURE',
     highlightWord: 'solid hardwood',
     description: 'We deliver bespoke, hand-crafted solid hardwood furniture. From heritage dining tables to office desks, each piece is designed to stand the test of generations in Zimbabwe.',
-    image: '/src/assets/images/Hero.jpg',
+    image: '/images/Hero.jpg',
     location: 'Harare Workshop',
     label: 'Custom Furniture'
   },
@@ -21,7 +21,7 @@ const SLIDES = [
     titleLine2: 'CUPBOARDS',
     highlightWord: 'modern cabinets',
     description: 'Transform your culinary space with custom-fitted modern cabinets. We combine deep walnut panels, soft-close hardware, and bespoke stone surfaces seamlessly.',
-    image: '/src/assets/images/670969419_122277584018017601_4374921876692496676_n.jpg',
+    image: '/images/670969419_122277584018017601_4374921876692496676_n.jpg',
     location: 'Borrowdale, Harare',
     label: 'Kitchen Cupboards'
   },
@@ -32,7 +32,7 @@ const SLIDES = [
     titleLine2: 'WARDROBES',
     highlightWord: 'floor-to-ceiling',
     description: 'Maximize your dressing area with luxury floor-to-ceiling wardrobe systems. Featuring custom drawers, mahogany dividers, and sleek embedded LED warm lighting profiles.',
-    image: '/src/assets/images/671151715_122277620282017601_5377273333945561276_n.jpg',
+    image: '/images/671151715_122277620282017601_5377273333945561276_n.jpg',
     location: 'Glen Lorne, Harare',
     label: 'Bespoke Wardrobes'
   },
@@ -43,7 +43,7 @@ const SLIDES = [
     titleLine2: 'STRUCTURES',
     highlightWord: 'engineered timber',
     description: 'High-precision design and installation of engineered timber roof frameworks, rafters, and timber joists, manufactured to rigid Zimbabwean building standards.',
-    image: '/src/assets/images/672072120_122277620186017601_8849540484521759648_n.jpg',
+    image: '/images/672072120_122277620186017601_8849540484521759648_n.jpg',
     location: 'Chishawasha Hills, Harare',
     label: 'Timber Roofing'
   },
@@ -54,7 +54,7 @@ const SLIDES = [
     titleLine2: 'STRUCTURES',
     highlightWord: 'precision craftsmanship',
     description: 'Our roofing and structural timber work blends precise engineering with durable materials, delivering a reliable finish that looks exceptional from every angle.',
-    image: '/src/assets/images/Hero3.jpg',
+    image: '/images/Hero3.jpg',
     location: 'Harare Suburbs',
     label: 'Roofing Projects'
   },
@@ -65,7 +65,7 @@ const SLIDES = [
     titleLine2: 'JOINERY',
     highlightWord: 'custom creation',
     description: 'From custom cabinetry to elegant tables, our joinery workshop brings every design to life with thoughtful detailing and premium finishes.',
-    image: '/src/assets/images/Hero.jpg',
+    image: '/images/Hero.jpg',
     location: 'Workshop Gallery',
     label: 'Furniture Craft'
   }

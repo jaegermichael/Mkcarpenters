@@ -78,8 +78,8 @@ export const PORTFOLIO_DATA: PortfolioItem[] = [
     id: 'proj-1',
     title: 'Modern Walnut Kitchen cupboards',
     category: 'Kitchens',
-    image: '/src/assets/images/670969419_122277584018017601_4374921876692496676_n.jpg',
-    beforeImage: '/src/assets/images/671933748_122277619604017601_6176775467726571486_n.jpg',
+    image: '/images/670969419_122277584018017601_4374921876692496676_n.jpg',
+    beforeImage: '/images/671933748_122277619604017601_6176775467726571486_n.jpg',
     description: 'Complete custom kitchen transformation. Outfitted with high-gloss walnut flat-panel cabinets, premium soft-close mechanisms, gold bar pull handles, and a beautifully integrated pantry cabinet.',
     location: 'Borrowdale, Harare'
   },
@@ -87,8 +87,8 @@ export const PORTFOLIO_DATA: PortfolioItem[] = [
     id: 'proj-2',
     title: 'Executive Walk-in Wardrobes',
     category: 'Wardrobes',
-    image: '/src/assets/images/671151715_122277620282017601_5377273333945561276_n.jpg',
-    beforeImage: '/src/assets/images/672115654_122277614072017601_3666355845502473139_n.jpg',
+    image: '/images/671151715_122277620282017601_5377273333945561276_n.jpg',
+    beforeImage: '/images/672115654_122277614072017601_3666355845502473139_n.jpg',
     description: 'Floor-to-ceiling built-in wardrobe system in a master suite. Features custom mahogany dividers, glass door cabinets, built-in soft-close shoe drawers, and warm LED accent sensor lights.',
     location: 'Glen Lorne, Harare'
   },
@@ -96,7 +96,7 @@ export const PORTFOLIO_DATA: PortfolioItem[] = [
     id: 'proj-3',
     title: 'Bespoke Solid Oak Dining Suite',
     category: 'Furniture',
-    image: '/src/assets/images/669620225_122277609620017601_7575890349107756892_n.jpg',
+    image: '/images/669620225_122277609620017601_7575890349107756892_n.jpg',
     description: 'A hand-crafted 10-seater solid oak dining table. Features mortise and tenon joinery, a custom oiled finish highlighting natural grain patterns, and heavy-duty, matching oak master chairs.',
     location: 'Chishawasha Hills, Harare'
   },
@@ -104,7 +104,7 @@ export const PORTFOLIO_DATA: PortfolioItem[] = [
     id: 'proj-4',
     title: 'Timber Rafter & Roof Truss Structure',
     category: 'Roofing Projects',
-    image: '/src/assets/images/672072120_122277620186017601_8849540484521759648_n.jpg',
+    image: '/images/672072120_122277620186017601_8849540484521759648_n.jpg',
     description: 'Structural design and assembly of load-bearing timber roof trusses for a double-story residence. Engineered using pressure-treated, premium Zimbabwean structural pine.',
     location: 'Mount Pleasant, Harare'
   },
@@ -112,7 +112,7 @@ export const PORTFOLIO_DATA: PortfolioItem[] = [
     id: 'proj-5',
     title: 'Corporate Reception & Wall Paneling',
     category: 'Commercial Projects',
-    image: '/src/assets/images/674049371_122277620462017601_3315477051637264018_n.jpg',
+    image: '/images/674049371_122277620462017601_3315477051637264018_n.jpg',
     description: 'Bespoke office reception refurbishment. Features a spectacular floating ash timber reception desk, custom routed wall wood panels, and integrated backlighting for corporate branding.',
     location: 'Eastlea Office Park, Harare'
   },
@@ -120,7 +120,7 @@ export const PORTFOLIO_DATA: PortfolioItem[] = [
     id: 'proj-6',
     title: 'Knotty Pine Ceiling & Bulkheads',
     category: 'Roofing Projects',
-    image: '/src/assets/images/Hero3.jpg',
+    image: '/images/Hero3.jpg',
     description: 'Stunning varnished knotty pine timber ceiling installation. Includes modern dry-wall bulkheads, multi-tiered dimensions, and warm spot-light configurations.',
     location: 'Avondale, Harare'
   }
@@ -134,7 +134,7 @@ export const TESTIMONIALS_DATA: Testimonial[] = [
     location: 'Borrowdale',
     comment: 'MK Carpenters transformed our kitchen beautifully. The deep walnut wood finish is absolutely gorgeous. Excellent workmanship and complete professionalism from start to finish!',
     rating: 5,
-    avatar: '/src/assets/images/670489960_122277616712017601_4455588421837362638_n.jpg'
+    avatar: '/images/670489960_122277616712017601_4455588421837362638_n.jpg'
   },
   {
     id: 'test-2',
@@ -143,7 +143,7 @@ export const TESTIMONIALS_DATA: Testimonial[] = [
     location: 'Bulawayo',
     comment: 'As an interior designer, I am extremely particular about details and tolerances. MK Carpenters exceeded expectations on our last project in Glen Lorne. The built-in wardrobes are flawlessly aligned.',
     rating: 5,
-    avatar: '/src/assets/images/670933887_122277616610017601_5438942726923790038_n.jpg'
+    avatar: '/images/670933887_122277616610017601_5438942726923790038_n.jpg'
   },
   {
     id: 'test-3',
@@ -152,7 +152,7 @@ export const TESTIMONIALS_DATA: Testimonial[] = [
     location: 'Harare',
     comment: 'We contracted MK Carpenters for a complex double-story residential roof truss and timber lining job. They delivered on time, adhered to precise architectural blueprints, and worked with top-tier treated timber.',
     rating: 5,
-    avatar: '/src/assets/images/671171831_122277609512017601_1638334422808895698_n.jpg'
+    avatar: '/images/671171831_122277609512017601_1638334422808895698_n.jpg'
   }
 ];
 
@@ -162,42 +162,42 @@ export const PROCESS_STEPS: ProcessStep[] = [
     title: 'Consultation',
     description: 'We discuss your ideas, material preferences, style inspirations, and requirements either at our workshop, online, or over a quick phone call.',
     timeframe: 'Day 1',
-    image: '/src/assets/images/hero2.jpg'
+    image: '/images/hero2.jpg'
   },
   {
     number: 2,
     title: 'Site Visit & Measurements',
     description: 'Our senior craftsmen visit your home or business premises to take exact, high-precision laser measurements, ensuring custom woodwork fits perfectly.',
     timeframe: 'Within 48 hours',
-    image: '/src/assets/images/Hero.jpg'
+    image: '/images/Hero.jpg'
   },
   {
     number: 3,
     title: 'Design & Quotation',
     description: 'We generate a tailored design concept along with a detailed, transparent, cost-effective cost breakdown with no hidden fees.',
     timeframe: '2-3 Days',
-    image: '/src/assets/images/Hero3.jpg'
+    image: '/images/Hero3.jpg'
   },
   {
     number: 4,
     title: 'Construction',
     description: 'Our skilled carpenters handcraft your woodwork at our fully equipped Harare workshop using premium quality timber and high-precision machinery.',
     timeframe: 'Varies by project scale',
-    image: '/src/assets/images/672072120_122277620186017601_8849540484521759648_n.jpg'
+    image: '/images/672072120_122277620186017601_8849540484521759648_n.jpg'
   },
   {
     number: 5,
     title: 'Installation',
     description: 'We deliver and install the custom work on-site, ensuring a perfect, clean fit with minimal disruption to your daily life.',
     timeframe: '1-2 Days',
-    image: '/src/assets/images/670969419_122277584018017601_4374921876692496676_n.jpg'
+    image: '/images/670969419_122277584018017601_4374921876692496676_n.jpg'
   },
   {
     number: 6,
     title: 'Final Inspection',
     description: 'We carry out a meticulous quality check with you to review doors, drawer slides, finishes, and joints to ensure 100% satisfaction before hand-off.',
     timeframe: 'Day of Completion',
-    image: '/src/assets/images/669717765_122277611756017601_3125998464592087118_n.jpg'
+    image: '/images/669717765_122277611756017601_3125998464592087118_n.jpg'
   }
 ];
 

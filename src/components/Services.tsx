@@ -81,7 +81,7 @@ export default function Services() {
         <div className="grid grid-cols-2 gap-4 mb-12">
           <div className="rounded-3xl overflow-hidden border border-neutral-800 shadow-2xl">
             <img
-              src="/src/assets/images/670969419_122277584018017601_4374921876692496676_n.jpg"
+              src="/images/670969419_122277584018017601_4374921876692496676_n.jpg"
               alt="Modern kitchen cupboards"
               className="w-full h-44 sm:h-52 object-cover"
               referrerPolicy="no-referrer"
@@ -89,7 +89,7 @@ export default function Services() {
           </div>
           <div className="rounded-3xl overflow-hidden border border-neutral-800 shadow-2xl">
             <img
-              src="/src/assets/images/671151715_122277620282017601_5377273333945561276_n.jpg"
+              src="/images/671151715_122277620282017601_5377273333945561276_n.jpg"
               alt="Custom wardrobe installation"
               className="w-full h-44 sm:h-52 object-cover"
               referrerPolicy="no-referrer"
@@ -97,7 +97,7 @@ export default function Services() {
           </div>
           <div className="rounded-3xl overflow-hidden border border-neutral-800 shadow-2xl">
             <img
-              src="/src/assets/images/669620225_122277609620017601_7575890349107756892_n.jpg"
+              src="/images/669620225_122277609620017601_7575890349107756892_n.jpg"
               alt="Bespoke furniture"
               className="w-full h-44 sm:h-52 object-cover"
               referrerPolicy="no-referrer"
@@ -105,7 +105,7 @@ export default function Services() {
           </div>
           <div className="rounded-3xl overflow-hidden border border-neutral-800 shadow-2xl">
             <img
-              src="/src/assets/images/672072120_122277620186017601_8849540484521759648_n.jpg"
+              src="/images/672072120_122277620186017601_8849540484521759648_n.jpg"
               alt="Timber roofing structure"
               className="w-full h-44 sm:h-52 object-cover"
               referrerPolicy="no-referrer"
