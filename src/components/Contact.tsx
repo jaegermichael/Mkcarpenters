@@ -135,8 +135,8 @@ export default function Contact() {
                 </div>
                 <div>
                   <span className="block text-[10px] font-mono text-neutral-500">CALL OR WHATSAPP</span>
-                  <a href="tel:+263772454545" className="block text-sm font-bold text-white hover:text-red-500 transition-colors">
-                    +263 77 245 4545
+                  <a href="tel:+263776739797" className="block text-sm font-bold text-white hover:text-red-500 transition-colors">
+                    +263 77 673 9797
                   </a>
                 </div>
               </div>

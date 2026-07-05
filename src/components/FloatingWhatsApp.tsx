@@ -12,7 +12,7 @@ export default function FloatingWhatsApp() {
     return () => clearTimeout(timer);
   }, []);
 
-  const whatsappUrl = "https://wa.me/263772454545?text=Hi%20MK%20Carpenters!%20I%20visited%20your%20website%20and%20would%20like%20to%20request%20a%20free%20consultation%20and%20quote%20for%20some%20custom%20carpentry.";
+  const whatsappUrl = "https://wa.me/263776739797?text=Hi%20MK%20Carpenters!%20I%20visited%20your%20website%20and%20would%20like%20to%20request%20a%20free%20consultation%20and%20quote%20for%20some%20custom%20carpentry.";
 
   return (
     <div className="fixed bottom-6 right-6 z-40 flex flex-col items-end pointer-events-none" id="whatsapp-widget">

@@ -97,12 +97,12 @@ export default function Header() {
           {/* Call to Action Button */}
           <div className="hidden lg:flex items-center space-x-4">
             <a
-              href="tel:+263772100200"
+              href="tel:+263776739797"
               className="flex items-center space-x-2 text-neutral-300 hover:text-red-400 font-sans text-sm font-semibold transition-colors"
               id="header-phone"
             >
               <Phone className="w-4 h-4 text-red-500" />
-              <span>+263 77 245 4545</span>
+              <span>+263 77 673 9797</span>
             </a>
             <a
               href="#contact"
