@@ -1,0 +1,6 @@
+{
+  "name": "MK Carpenters",
+  "description": "Premium Zimbabwean carpentry and custom woodworking services specializing in bespoke furniture, modern kitchen cupboards, elegant built-in wardrobes, robust roofing timber structures, ceilings, and commercial shop fittings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

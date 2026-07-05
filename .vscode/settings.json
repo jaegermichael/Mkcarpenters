@@ -1,0 +1,13 @@
+{
+    "errorLens.decorations": {
+        
+        "errorRange": {},
+        "warningRange": {},
+        "infoRange": {},
+        "hintRange": {},
+        "errorMessage": {},
+        "warningMessage": {},
+        "infoMessage": {},
+        "hintMessage": {}
+    }
+}
